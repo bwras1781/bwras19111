@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="TikTok ve Instagram medya indirme aracı.">
+  <title>bwras1881 | Media Downloader</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="glow glow-a"></div><div class="glow glow-b"></div>
+  <header class="topbar">
+    <a class="brand" href="/"><span class="brand-icon">bw</span><span>bwras<span>1881</span></span></a>
+    <div class="top-status"><i></i> MEDIA DOWNLOADER</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span></span> YOUR MEDIA, YOUR FORMAT</div>
+      <h1>Save what<br><em>you love.</em></h1>
+      <p class="intro">TikTok ve Instagram içeriklerini tek bir yerde yönet. Bağlantını ekle, içerik türünü seç, uygun formatı belirle.</p>
+    </section>
+
+    <section class="tool-card">
+      <div class="card-top">
+        <div><div class="card-title">Medya indir</div><div class="card-desc">Başlamak için platformunu seç.</div></div>
+        <div class="shield">✓ Güvenli bağlantı</div>
+      </div>
+
+      <div class="field-label">PLATFORM</div>
+      <div class="platform-tabs" role="tablist">
+        <button class="platform-tab active" data-platform="instagram" type="button"><span class="ig-symbol">◎</span> Instagram</button>
+        <button class="platform-tab" data-platform="tiktok" type="button"><span class="tt-symbol">♪</span> TikTok</button>
+      </div>
+
+      <div class="field-label content-label">İÇERİK TÜRÜ</div>
+      <div id="type-grid" class="type-grid"></div>
+
+      <form id="download-form">
+        <label class="field-label" for="media-url">İÇERİK BAĞLANTISI</label>
+        <div class="url-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.07 0l3-3A5 5 0 0 0 13 2.93l-1.72 1.71M14 11a5 5 0 0 0-7.07 0l-3 3A5 5 0 0 0 11 21.07l1.71-1.71"/></svg>
+          <input id="media-url" type="url" placeholder="https://www.instagram.com/reel/..." required>
+          <button type="button" id="paste-btn">Yapıştır</button>
+        </div>
+
+        <div class="format-heading">
+          <span class="field-label">ÇIKTI FORMATI</span>
+          <span class="format-hint" id="format-hint">Video için MP4</span>
+        </div>
+        <div class="format-grid" id="format-grid">
+          <label class="format-choice chosen"><input type="radio" name="format" value="mp4" checked><span class="format-symbol">▶</span><span><b>MP4</b><small>Video</small></span><i></i></label>
+          <label class="format-choice"><input type="radio" name="format" value="mp3"><span class="format-symbol audio">♫</span><span><b>MP3</b><small>Ses</small></span><i></i></label>
+        </div>
+        <button class="submit-btn" type="submit"><span>Bağlantıyı kontrol et</span><b>↗</b></button>
+        <p id="status" class="status" aria-live="polite"></p>
+      </form>
+      <div class="legal-note">Yalnızca indirme ve kullanma hakkına sahip olduğun içerikleri kullan. Özel hesaplara erişim sağlanmaz.</div>
+    </section>
+
+    <section class="supported">
+      <div class="section-tag">TEK PLATFORM DEĞİL, TÜM MEDYAN</div>
+      <h2>İhtiyacın olan içerik, <em>tek yerde.</em></h2>
+      <div class="feature-grid">
+        <article><span class="feature-icon purple">▣</span><h3>Reels & Videolar</h3><p>Desteklenen videoları MP4, seslerini MP3 olarak hazırla.</p></article>
+        <article><span class="feature-icon teal">▧</span><h3>Fotoğraf & Carousel</h3><p>Tekli veya çoklu görselleri ayrı dosyalar olarak al.</p></article>
+        <article><span class="feature-icon pink">◉</span><h3>Story</h3><p>Erişim iznin olan hikâye içerikleri için destek.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand small-brand" href="/"><span class="brand-icon">bw</span><span>bwras<span>1881</span></span></a><span>© <span id="year"></span> bwras1881</span><span class="footer-muted">TikTok ve Instagram'dan bağımsızdır.</span></footer>
+  <script src="/app.js"></script>
+</body>
+</html>
