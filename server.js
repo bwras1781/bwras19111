@@ -64,7 +64,7 @@ app.post("/api/inspect", async (req, res) => {
 
   try {
     const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 15000);
+    const timeout = setTimeout(() => controller.abort(), 25000);
 
     const apiUrl = `https://${RAPIDAPI_HOST}/fetch?url=${encodeURIComponent(parsed.toString())}`;
     const apiRes = await fetch(apiUrl, {
